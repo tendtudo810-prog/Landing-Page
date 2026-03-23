@@ -6,8 +6,9 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #111;
-    color: #fff;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+    min-height: 100vh;
 }
 
 header {
@@ -21,7 +22,7 @@ header h1 {
     margin-bottom: 15px;
 }
 
-header p{
+header p {
     margin-bottom: 20px;
 }
 
@@ -82,4 +83,10 @@ footer {
 .card:hover {
     transform: scale(1.05);
     background-color: #2a2a2a;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
 }
