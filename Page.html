@@ -8,29 +8,64 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <span class="brand-icon"><img src="dumbbell.png" alt="Dumbbell"></span>
+                <span class="brand-text">PowerFit</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                <li><a href="#stats" class="nav-link">Estatísticas</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn btn-nav-outline">Entrar</button>
+                <button class="btn btn-nav-primary">Cadastrar</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
     <!-- HERO SECTION -->
-    <header>
+    <header class="hero">
         <h1>Transforme seu corpo na PowerFit</h1>
-        <p>Treinos personalizados, equipamentos modernos e resultados comprovados.</p>
-        <a href="#contato">Começar agora!</a>
+        <p>Descubra o poder do treino personalizado com a PowerFit.</p>
+        <a href="#servicos" class="cta-button">Começar Agora</a>
     </header>
 
     <!-- SERVIÇOS -->
-    <section class="servicos">
+    <section class="servicos" id="servicos">
         <h2>Nossos Serviços</h2>
-        <p>Descubra os programas que transformarão suas expectativas</p>
+        <p>Descubra os programas que transformarão suas expectativas e resultados. A fim de maximizar seu potencial, oferecemos soluções personalizadas para cada cliente.</p>
         <div class="container-servicos">
             <div class="card">
-                <h3>Treinos Personalizados</h3>
-                <p>Programas de treino adaptados às suas necessidades e objetivos específicos, criados por nossos profissionais certificados.</p>
+                <img src="images/photo-1583454110551-21f2fa2afe61.jpg" alt="Treinos Personalizados" class="card-image">
+                <div class="card-content">
+                    <h3>Treinos Personalizados</h3>
+                    <p>Programas de treino adaptados às suas necessidades e objetivos específicos, criados por nossos profissionais certificados.</p>
+                </div>
             </div>
             <div class="card">
-                <h3>Treino Funcional</h3>
-                <p>Melhore sua resistência e condicionamento com exercícios dinâmicos e variados que fortalecem corpo e mente.</p>
+                <img src="images/photo-1599058917212-d750089bc07e.jpg" alt="Treino Funcional" class="card-image">
+                <div class="card-content">
+                    <h3>Treino Funcional</h3>
+                    <p>Melhore sua resistência e condicionamento com exercícios dinâmicos e variados que fortalecem corpo e mente.</p>
+                </div>
             </div>
             <div class="card">
-                <h3>Aulas de Grupo</h3>
-                <p>Participe de aulas motivadoras como Zumba, Spinning e Yoga para manter-se ativo e socializar com a comunidade.</p>
+                <img src="images/photo-1571902943202-507ec2618e8f.jpg" alt="Aulas de Grupo" class="card-image">
+                <div class="card-content">
+                    <h3>Aulas de Grupo</h3>
+                    <p>Participe de aulas motivadoras como Zumba, Spinning e Yoga para manter-se ativo e socializar com a comunidade.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -46,12 +81,32 @@
     <section id="depoimentos">
         <h2>O que nossos alunos dizem</h2>
         <p>Histórias reais de transformação e sucesso</p>
-        <p>"A PowerFit mudou minha vida! Os treinos são desafiadores e os profissionais são incríveis."</p>
-        <p>"Excelente ambiente e equipe dedicada. Recomendo a todos!"</p>
-        <p>"A melhor escolha que fiz para minha saúde e bem-estar!"</p>
-        <p>"Serviço de qualidade e atendimento excelente. Recomendo!"</p>
-        <p>"Equipe profissional e ambiente acolhedor. Recomendo fortemente!"</p>
-        <p>"Excelente experiência! Recomendo para todos que buscam um ambiente de treino de qualidade."</p>
+        <div class="testimonials-container">
+            <div class="testimonial-card">
+                <img src="images/photo-1544723795-3fb6469f5b39.jpg" alt="Depoimento" class="testimonial-avatar">
+                <p>"A PowerFit mudou minha vida! Os treinos são desafiadores e os profissionais são incríveis."</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="images/photo-1535713875002-d1d0cf377fde.jpg" alt="Depoimento" class="testimonial-avatar">
+                <p>"Excelente ambiente e equipe dedicada. Recomendo a todos!"</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="images/photo-1500648767791-00dcc994a43e.jpg" alt="Depoimento" class="testimonial-avatar">
+                <p>"A melhor escolha que fiz para minha saúde e bem-estar!"</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="images/photo-1599566150163-29194dcaad36.jpg" alt="Depoimento" class="testimonial-avatar">
+                <p>"Serviço de qualidade e atendimento excelente. Recomendo!"</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="images/photo-1607746882042-944635dfe10e.jpg" alt="Depoimento" class="testimonial-avatar">
+                <p>"Equipe profissional e ambiente acolhedor. Recomendo fortemente!"</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="images/photo-1544005313-94ddf0286df2.jpg" alt="Depoimento" class="testimonial-avatar">
+                <p>"Excelente experiência! Recomendo para todos que buscam um ambiente de treino de qualidade."</p>
+            </div>
+        </div>
     </section>
 
     <!-- ESTATÍSTICAS -->
@@ -75,7 +130,34 @@
 
     <!-- FOOTER -->
     <footer>
-        <p>&copy; 2024 Academia PowerFit. Todos os direitos reservados. | Transformando vidas através do fitness</p>
+        <p>&copy; 2026 Academia PowerFit. Todos os direitos reservados. | Transformando vidas através do fitness</p>
     </footer>
+
+    <script>
+        // Menu Mobile Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a nav link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (event) => {
+            if (!event.target.closest('.navbar-container')) {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            }
+        });
+    </script>
 </body>
 </html>
